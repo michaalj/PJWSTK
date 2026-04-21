@@ -1,0 +1,24 @@
+# Compiled Java class files
+*.class
+
+# Build output directories (configured in .vscode/settings.json)
+**/bin/
+
+# Maven build output
+**/target/
+
+# Jar files
+*.jar
+
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/

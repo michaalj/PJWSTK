@@ -1,0 +1,38 @@
+--------- Files containing rakieta --------
+Kolejny finał dla Świątek.txt
+Krwawy scenariusz Kijowa coraz bliżej.txt
+Linette zagrała tak, że brakuje słów. Koncert. Polka w półfinale Australian Open.txt
+Najlepsza szansa Ukrainy. Udana ofensywa może zakończyć wojnę z Rosją.txt
+Po górach trupów, ale idą naprzód. Awdijiwka niepokojąco przypomina Bachmut 2.0.txt
+Rosjanie w trybie paniki, bo Ukraińcy odbili ciut terenu.txt
+Rosjanie zawzięcie próbują udowodnić, że w tej wojnie da się atakować. Ukraińcy na razie sobie darowali.txt
+To był ten dzień. Ukraińcy dostali upragnione ATACMS i od razu zrobili Rosjanom jesień średniowiecza.txt
+Ukraińcy dostali kolejną groźną broń. Ma jedną zaletę, która bardzo zasmuci Rosjan.txt
+ 
+--------- Files containing armia artyleria front wojsko  --------
+Czas w ms = 0.9745
+Krwawy scenariusz Kijowa coraz bliżej.txt
+Po górach trupów, ale idą naprzód. Awdijiwka niepokojąco przypomina Bachmut 2.0.txt
+Rosjanie przetaczają się przez centrum Bachmutu.txt
+Rosjanie w trybie paniki, bo Ukraińcy odbili ciut terenu.txt
+Rosjanie zawzięcie próbują udowodnić, że w tej wojnie da się atakować. Ukraińcy na razie sobie darowali.txt
+Ukraińcy dostali kolejną groźną broń. Ma jedną zaletę, która bardzo zasmuci Rosjan.txt
+--------- Files containing max of: armia artyleria front generał wojsko broń bitwa atakować  --------
+5. Najlepsza szansa Ukrainy. Udana ofensywa może zakończyć wojnę z Rosją.txt
+4. Krwawy scenariusz Kijowa coraz bliżej.txt
+4. Rosjanie zawzięcie próbują udowodnić, że w tej wojnie da się atakować. Ukraińcy na razie sobie darowali.txt
+3. smutny koniec ukraińskiej kontrofensywy.txt
+3. Po górach trupów, ale idą naprzód. Awdijiwka niepokojąco przypomina Bachmut 2.0.txt
+3. Rosjanie przetaczają się przez centrum Bachmutu.txt
+-------- Files closest to the profile: 'militaria' --------
+Czas w ms = 6.6554
+files\smutny koniec ukraińskiej kontrofensywy.txt: 44.2
+files\Najlepsza szansa Ukrainy. Udana ofensywa może zakończyć wojnę z Rosją.txt: 34.8
+files\To był ten dzień. Ukraińcy dostali upragnione ATACMS i od razu zrobili Rosjanom jesień średniowiecza.txt: 31.0
+files\Kolejny finał dla Świątek.txt: 30.1
+files\Polak w finale Australian Open.txt: 30.1
+files\Rosjanie zawzięcie próbują udowodnić, że w tej wojnie da się atakować. Ukraińcy na razie sobie darowali.txt: 30.0
+files\Niemcy nadal nie przyspieszyły. Dopóki Berlin nie obejmie potęgi militarnej, nie może przewodzić Europie.txt: 29.3
+files\Po górach trupów, ale idą naprzód. Awdijiwka niepokojąco przypomina Bachmut 2.0.txt: 29.3
+files\Wojna na kasowanie. Jak narzędzia Facebooka stają się bronią w wojennej rozgrywce.txt: 28.7
+files\Majstersztyk Wimbledonu. Szach i mat, Putin i Łukaszenka ograni.txt: 28.0

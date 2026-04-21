@@ -1,0 +1,26 @@
+# BTC Price Direction Forecasting — Requirements
+# Install: pip install -r requirements.txt
+
+# Core
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+
+# Deep Learning
+torch>=2.1          # pip install torch (CPU) or see pytorch.org for GPU
+
+# HTTP / APIs
+requests>=2.31
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.12
+plotly>=5.17        # optional: for interactive charts
+
+# Notebook
+jupyter>=1.0
+ipykernel>=6.0
+
+# Optional: Temporal Fusion Transformer
+# pytorch-forecasting>=1.0
+# pytorch-lightning>=2.0

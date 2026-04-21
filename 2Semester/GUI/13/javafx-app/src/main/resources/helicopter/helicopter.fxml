@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="helicopter.HelicopterController"
+      spacing="14"
+      style="-fx-background-color: #1b2838; -fx-padding: 18;"
+      prefWidth="560" prefHeight="620">
+
+    <!-- Title -->
+    <Text text="HELICOPTER CONTROL PANEL"
+          style="-fx-font-size: 17px; -fx-font-weight: bold; -fx-fill: #c7d5e0;"/>
+
+    <!-- Top row: Cockpit + Instruments -->
+    <HBox spacing="18">
+
+        <!-- Cockpit View -->
+        <VBox spacing="6">
+            <Text text="COCKPIT VIEW" style="-fx-fill: #66c0f4; -fx-font-size: 10px;"/>
+            <Pane prefWidth="290" prefHeight="180"
+                  style="-fx-background-color: #0a0e1a; -fx-border-color: #66c0f4; -fx-border-width: 2;">
+                <!-- Sky -->
+                <Rectangle layoutX="0" layoutY="0"   width="290" height="90"
+                           style="-fx-fill: #1a3a5c;"/>
+                <!-- Ground -->
+                <Rectangle layoutX="0" layoutY="90"  width="290" height="90"
+                           style="-fx-fill: #3d2b1f;"/>
+                <!-- Horizon line -->
+                <Line startX="0" startY="90" endX="290" endY="90"
+                      style="-fx-stroke: #66c0f4; -fx-stroke-width: 1;"/>
+                <!-- HUD crosshair -->
+                <Line startX="145" startY="65" endX="145" endY="115"
+                      style="-fx-stroke: #00ff00; -fx-stroke-width: 1.5;"/>
+                <Line startX="115" startY="90" endX="175" endY="90"
+                      style="-fx-stroke: #00ff00; -fx-stroke-width: 1.5;"/>
+                <!-- Target box -->
+                <Rectangle layoutX="115" layoutY="72" width="60" height="36"
+                           style="-fx-fill: transparent; -fx-stroke: #00ff00; -fx-stroke-width: 1;"/>
+                <!-- HUD labels -->
+                <Text layoutX="6" layoutY="18" text="ALT" style="-fx-fill: #00ff00; -fx-font-size: 10px;"/>
+                <Text layoutX="230" layoutY="18" text="HDG" style="-fx-fill: #00ff00; -fx-font-size: 10px;"/>
+            </Pane>
+        </VBox>
+
+        <!-- Instruments -->
+        <VBox spacing="18" prefWidth="220">
+
+            <!-- Altitude -->
+            <VBox spacing="5">
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Text text="ALTITUDE" style="-fx-fill: #66c0f4; -fx-font-size: 11px;"/>
+                    <Label fx:id="altitudeLabel" text="0 m"
+                           style="-fx-text-fill: #c7d5e0; -fx-font-size: 11px;"/>
+                </HBox>
+                <ProgressBar fx:id="altitudeBar" progress="0.0" prefWidth="220"
+                             style="-fx-accent: #2ecc71;"/>
+            </VBox>
+
+            <!-- Fuel -->
+            <VBox spacing="5">
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Text text="FUEL" style="-fx-fill: #66c0f4; -fx-font-size: 11px;"/>
+                    <Label fx:id="fuelLabel" text="100%"
+                           style="-fx-text-fill: #c7d5e0; -fx-font-size: 11px;"/>
+                </HBox>
+                <ProgressBar fx:id="fuelBar" progress="1.0" prefWidth="220"
+                             style="-fx-accent: #e67e22;"/>
+            </VBox>
+
+            <!-- Rotor Speed -->
+            <VBox spacing="5">
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <Text text="ROTOR SPEED" style="-fx-fill: #66c0f4; -fx-font-size: 11px;"/>
+                    <Label fx:id="rotorLabel" text="0 RPM"
+                           style="-fx-text-fill: #c7d5e0; -fx-font-size: 11px;"/>
+                </HBox>
+                <Slider fx:id="rotorSlider" min="0" max="100" value="0"
+                        showTickLabels="true" showTickMarks="true"
+                        majorTickUnit="25" prefWidth="220"/>
+            </VBox>
+        </VBox>
+    </HBox>
+
+    <Separator style="-fx-background-color: #2a475e;"/>
+
+    <!-- Flight Controls -->
+    <VBox spacing="8">
+        <Text text="FLIGHT CONTROLS" style="-fx-fill: #66c0f4; -fx-font-size: 11px;"/>
+        <GridPane hgap="6" vgap="6" alignment="CENTER">
+            <Button text="&#8679; UP" onAction="#handleUp"
+                    style="-fx-background-color: #2a475e; -fx-text-fill: #c7d5e0;
+                           -fx-font-weight: bold; -fx-pref-width: 90; -fx-pref-height: 44;"
+                    GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+            <Button text="&#8678; LEFT" onAction="#handleLeft"
+                    style="-fx-background-color: #2a475e; -fx-text-fill: #c7d5e0;
+                           -fx-font-weight: bold; -fx-pref-width: 90; -fx-pref-height: 44;"
+                    GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+            <Button text="HOVER" onAction="#handleHover"
+                    style="-fx-background-color: #c0392b; -fx-text-fill: white;
+                           -fx-font-weight: bold; -fx-pref-width: 90; -fx-pref-height: 44;"
+                    GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+            <Button text="RIGHT &#8680;" onAction="#handleRight"
+                    style="-fx-background-color: #2a475e; -fx-text-fill: #c7d5e0;
+                           -fx-font-weight: bold; -fx-pref-width: 90; -fx-pref-height: 44;"
+                    GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+            <Button text="&#8681; DOWN" onAction="#handleDown"
+                    style="-fx-background-color: #2a475e; -fx-text-fill: #c7d5e0;
+                           -fx-font-weight: bold; -fx-pref-width: 90; -fx-pref-height: 44;"
+                    GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+        </GridPane>
+    </VBox>
+
+    <Separator style="-fx-background-color: #2a475e;"/>
+
+    <!-- Status Bar -->
+    <Label fx:id="statusLabel" text="Status: Engines off — set rotor speed to take off."
+           style="-fx-text-fill: #8f98a0; -fx-font-size: 12px;"/>
+</VBox>

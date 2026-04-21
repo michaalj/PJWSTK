@@ -1,0 +1,35 @@
+# Arduino build artifacts
+build/
+*.elf
+*.hex
+*.map
+*.eep
+*.lst
+
+# Arduino IDE
+*.bak
+*.tmp
+.arduino15/
+
+# Arduino libraries (managed separately)
+libraries/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# VS Code
+.vscode/
+
+# Logs
+*.log

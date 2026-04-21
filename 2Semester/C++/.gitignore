@@ -1,0 +1,41 @@
+# Build artifacts
+build/
+cmake-build-*/
+out/
+
+# Compiled binaries (no extension on macOS/Linux, .exe on Windows)
+main
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Debug symbol bundles (macOS)
+*.dSYM/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+install_manifest.txt
+CTestTestfile.cmake
+_CPack_Packages/
+
+# Generated output files (from exercise tasks)
+output.txt
+normalized_*
+
+# IDE / editor
+.vscode/
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.db
+.DS_Store
+Thumbs.db

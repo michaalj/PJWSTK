@@ -1,0 +1,17 @@
+Statystyki dopasowań dla metody SIFT:
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (2).jpeg: suma dopasowań = 60654, najlepszy w 6 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (4).jpeg: suma dopasowań = 67402, najlepszy w 165 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (5).jpeg: suma dopasowań = 44102, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (6).jpeg: suma dopasowań = 65517, najlepszy w 85 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (7).jpeg: suma dopasowań = 59344, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (12).jpeg: suma dopasowań = 56706, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (13).jpeg: suma dopasowań = 42378, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (14).jpeg: suma dopasowań = 38839, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (15).jpeg: suma dopasowań = 35562, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (16).jpeg: suma dopasowań = 57291, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (17).jpeg: suma dopasowań = 41998, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (18).jpeg: suma dopasowań = 53756, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (19).jpeg: suma dopasowań = 35903, najlepszy w 0 klatkach
+
+-> Najwięcej dopasowań: /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (4).jpeg (67402)
+-> Najczęściej najlepszy: /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (4).jpeg (165 razy)

@@ -1,0 +1,73 @@
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+*.so
+
+# ── Virtual environments ──────────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Dataset (large binary — do not commit) ───────────────────
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.json
+
+# ── Trained model artefacts ───────────────────────────────────
+*.pkl
+*.pickle
+*.joblib
+*.zip          # stable-baselines3 model zips
+ppo_slot_agent/
+
+# ── TensorBoard logs ─────────────────────────────────────────
+ppo_slot_agent/tb_logs/
+runs/
+
+# ── Generated plots & reports ─────────────────────────────────
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.html
+
+# ── OS & editor artefacts ────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Coverage & testing ────────────────────────────────────────
+.coverage
+.pytest_cache/
+htmlcov/
+
+# ── Misc ──────────────────────────────────────────────────────
+*.log
+*.tmp
+.cache/

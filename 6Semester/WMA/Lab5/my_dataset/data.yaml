@@ -1,0 +1,13 @@
+train: ../my_dataset/train/images
+val: ../my_dataset/valid/images
+test: ../my_dataset/test/images
+
+nc: 4
+names: ['Drzewo', 'Hulajnoga', 'Samochod', 'Znak_drogowy']
+
+roboflow:
+  workspace: pjatk-asi3j
+  project: my-first-project-vpcu3
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/pjatk-asi3j/my-first-project-vpcu3/dataset/1

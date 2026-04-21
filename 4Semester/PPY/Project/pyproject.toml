@@ -1,0 +1,112 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portfoliosense"
+version = "0.1.0"
+description = "Portfolio risk analysis toolkit powered by free market data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Michał Jarek", email = "s27765@pjwstk.edu.pl" }]
+keywords = ["finance", "portfolio", "risk", "quantitative"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+]
+dependencies = [
+    "yfinance>=0.2.0,<1.0",
+    "pandas>=2.0,<3.0",
+    "numpy>=1.26,<3.0",
+    "pyarrow>=14.0",
+    "pydantic>=2.5,<3.0",
+    "pydantic-settings>=2.1,<3.0",
+    "scipy>=1.11,<2.0",
+    "typer>=0.9,<1.0",
+    "rich>=13.0",
+    "matplotlib>=3.7,<4.0",
+    "jinja2>=3.1,<4.0",
+    "httpx>=0.25,<1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4,<9.0",
+    "pytest-cov>=4.1",
+    "mypy>=1.8",
+    "ruff>=0.3",
+    "pandas-stubs>=2.0",
+]
+
+[project.scripts]
+portfoliosense = "portfoliosense.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+portfoliosense = ["templates/*.j2"]
+
+# Ruff - linter and formatter
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [
+    "E",    # pycodestyle errors
+    "W",    # pycodestyle warnings
+    "F",    # Pyflakes
+    "I",    # isort
+    "N",    # pep8-naming
+    "UP",   # pyupgrade
+    "B",    # flake8-bugbear
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["portfoliosense"]
+
+# mypy - static type checker
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = false
+
+[[tool.mypy.overrides]]
+module = ["yfinance.*", "scipy.*", "matplotlib.*"]
+ignore_missing_imports = true
+
+# pytest
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = [
+    "-ra",
+    "--strict-markers",
+    "--tb=short",
+]
+markers = [
+    "integration: marks tests that make real network calls (deselect with -m 'not integration')",
+    "slow: marks tests that are slow to run",
+]
+
+# Coverage
+[tool.coverage.run]
+source = ["portfoliosense"]
+omit = ["*/tests/*", "*/__main__.py"]
+
+[tool.coverage.report]
+show_missing = true
+exclude_lines = [
+    "pragma: no cover",
+    "if TYPE_CHECKING:",
+    "raise NotImplementedError",
+]

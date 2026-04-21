@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <!-- H2 in-memory database -->
+        <property name="hibernate.connection.driver_class">org.h2.Driver</property>
+        <property name="hibernate.connection.url">jdbc:h2:mem:mas05db;DB_CLOSE_DELAY=-1</property>
+        <property name="hibernate.connection.username">sa</property>
+        <property name="hibernate.connection.password"></property>
+        <property name="hibernate.dialect">org.hibernate.dialect.H2Dialect</property>
+
+        <!-- Auto-create schema from entities -->
+        <property name="hibernate.hbm2ddl.auto">create-drop</property>
+
+        <!-- Show generated SQL in console -->
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- Entity classes -->
+        <mapping class="mas05.model.Person"/>
+        <mapping class="mas05.model.Student"/>
+        <mapping class="mas05.model.Professor"/>
+        <mapping class="mas05.model.Course"/>
+        <mapping class="mas05.model.Enrollment"/>
+    </session-factory>
+</hibernate-configuration>

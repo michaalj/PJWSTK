@@ -1,0 +1,6 @@
+@APIapbd4_HostAddress = http://localhost:5045
+
+GET {{APIapbd4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="login.LoginController"
+      alignment="CENTER" spacing="16"
+      style="-fx-background-color: #f0f4f8; -fx-padding: 50 60 50 60;"
+      prefWidth="420" prefHeight="400">
+
+    <Text text="Welcome Back"
+          style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-fill: #2c3e50;"/>
+    <Text text="Please sign in to continue"
+          style="-fx-font-size: 13px; -fx-fill: #7f8c8d;"/>
+
+    <VBox spacing="5" maxWidth="300">
+        <Label text="Username" style="-fx-font-weight: bold; -fx-text-fill: #34495e;"/>
+        <TextField fx:id="usernameField" promptText="Enter username" prefWidth="300"
+                   style="-fx-background-radius: 6; -fx-border-radius: 6;"/>
+    </VBox>
+
+    <VBox spacing="5" maxWidth="300">
+        <Label text="Password" style="-fx-font-weight: bold; -fx-text-fill: #34495e;"/>
+        <PasswordField fx:id="passwordField" promptText="Enter password" prefWidth="300"
+                       style="-fx-background-radius: 6; -fx-border-radius: 6;"/>
+    </VBox>
+
+    <Button text="Log In" onAction="#handleLogin" prefWidth="300"
+            style="-fx-background-color: #3498db; -fx-text-fill: white;
+                   -fx-font-weight: bold; -fx-font-size: 14px;
+                   -fx-background-radius: 6; -fx-padding: 10;"/>
+
+    <Label fx:id="statusLabel" text="" wrapText="true" maxWidth="300"
+           style="-fx-font-size: 13px; -fx-alignment: center;"/>
+
+    <VBox.margin>
+        <Insets top="10"/>
+    </VBox.margin>
+</VBox>

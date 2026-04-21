@@ -1,0 +1,57 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+pip-wheel-metadata/
+*.spec
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# PyTorch / TensorFlow model artifacts
+*.pt
+*.pth
+*.h5
+*.pb
+*.tflite
+*.onnx
+*.engine
+*.mlmodel
+runs/
+
+# Generated output files
+Lab1/output/
+Lab2/output/
+Lab3/output/cropped/
+Lab3/output/results/
+Lab4/output/
+
+# Screenshots saved at runtime
+screenshot.jpg
+
+# YOLOv5 dataset downloads and experiment results
+Lab5/runs/
+Lab5/data/coco/
+Lab5/data/coco128/
+
+# Weights downloaded at runtime (not custom trained weights)
+Lab5/yolov5*.pt

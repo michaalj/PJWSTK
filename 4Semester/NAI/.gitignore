@@ -1,0 +1,25 @@
+# Compiled Java class files
+**/bin/
+**/*.class
+
+# VS Code Java project metadata
+**/.classpath
+**/.project
+**/.settings/
+
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Microsoft Office lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# IntelliJ IDEA
+**/.idea/
+**/*.iml
+
+# Gradle / Maven build artefacts
+**/build/
+**/target/

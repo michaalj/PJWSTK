@@ -1,0 +1,48 @@
+# Compiled Java class files
+*.class
+bin/
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# VS Code settings (keep settings.json to share project config)
+.vscode/*
+!.vscode/settings.json
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# SSL/TLS keystores and certificates — NEVER commit these
+*.jks
+*.keystore
+*.truststore
+*.p12
+*.pfx
+*.pem
+*.crt
+*.key
+*.cer
+
+# Log files
+*.log
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Maven / Gradle (not used here, but included for safety)
+target/
+build/
+.gradle/
+
+# Server's file-serving directory — local content, not part of the repo
+files/

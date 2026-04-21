@@ -1,0 +1,16 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APBD6", "APBD6.csproj", "{DD9FEDAC-9E7F-4855-A63C-AD565EB4B235}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DD9FEDAC-9E7F-4855-A63C-AD565EB4B235}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD9FEDAC-9E7F-4855-A63C-AD565EB4B235}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD9FEDAC-9E7F-4855-A63C-AD565EB4B235}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD9FEDAC-9E7F-4855-A63C-AD565EB4B235}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

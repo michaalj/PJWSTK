@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Project-specific generated artefacts
+data/
+plots/
+checkpoints/
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.zip
+
+# TensorBoard / training logs
+runs/
+tb_logs/
+ppo_slot_agent/
+
+# FastF1 cache
+**/data/cache/
+
+# Generated visualisations
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.html
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Testing
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Misc
+*.log
+*.tmp
+*.csv
+*.tsv

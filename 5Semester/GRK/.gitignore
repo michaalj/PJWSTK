@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/settings.json

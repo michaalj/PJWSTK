@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter checkpoints (keep .ipynb files)
+.ipynb_checkpoints/
+
+# Generated data
+data/
+checkpoints/
+
+# Trained models
+*.pt
+*.pth
+*.pkl
+*.pickle
+
+# Generated plots & reports
+plots/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.html
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Testing
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Misc
+*.log
+*.tmp

@@ -1,0 +1,60 @@
+# ── Secrets & environment ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Java / Kotlin ─────────────────────────────────────────────────────────────
+*.class
+*.jar
+!lib/*.jar
+**/bin/
+**/target/
+**/out/
+*.iml
+.idea/
+**/.idea/
+
+# ── C / C++ ───────────────────────────────────────────────────────────────────
+*.o
+*.obj
+*.exe
+*.out
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+install_manifest.txt
+*.dSYM/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+
+# ── OS noise ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Data & media files ────────────────────────────────────────────────────────
+**/data/
+**/frames/
+**/datasets/
+*.mp4
+*.mov
+*.avi
+*.mkv

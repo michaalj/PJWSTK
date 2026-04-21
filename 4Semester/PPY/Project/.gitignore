@@ -1,0 +1,61 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+*.egg-info/
+dist/
+build/
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.Python
+
+# IDE and OS noise
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated financial data
+data/cache/
+data/raw/
+output/
+*.parquet
+*.feather
+
+# Coverage and test reports
+.coverage
+coverage.xml
+htmlcov/
+*.lcov
+junit.xml
+
+# Packaging
+*.tar.gz
+*.whl
+
+# Docker
+docker-compose.override.yml
+
+# Logs
+*.log
+logs/

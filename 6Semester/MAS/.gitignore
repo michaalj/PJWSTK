@@ -1,0 +1,18 @@
+# Compiled output
+out/
+bin/
+target/
+*.class
+*.jar
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime data
+players.bin

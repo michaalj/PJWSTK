@@ -1,0 +1,17 @@
+Statystyki dopasowań dla metody ORB:
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (2).jpeg: suma dopasowań = 4635, najlepszy w 3 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (4).jpeg: suma dopasowań = 1505, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (5).jpeg: suma dopasowań = 3809, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (6).jpeg: suma dopasowań = 6163, najlepszy w 28 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (7).jpeg: suma dopasowań = 7366, najlepszy w 161 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (12).jpeg: suma dopasowań = 4897, najlepszy w 1 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (13).jpeg: suma dopasowań = 1082, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (14).jpeg: suma dopasowań = 2687, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (15).jpeg: suma dopasowań = 2089, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (16).jpeg: suma dopasowań = 3484, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (17).jpeg: suma dopasowań = 4776, najlepszy w 2 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (18).jpeg: suma dopasowań = 3045, najlepszy w 0 klatkach
+- Obraz /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (19).jpeg: suma dopasowań = 6499, najlepszy w 61 klatkach
+
+-> Najwięcej dopasowań: /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (7).jpeg (7366)
+-> Najczęściej najlepszy: /Users/michaal.j/Documents/PJWSTK/6semestr/WMA/Lab3/cropped/crop_Image (7).jpeg (161 razy)

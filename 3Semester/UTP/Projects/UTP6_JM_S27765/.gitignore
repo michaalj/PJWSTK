@@ -1,0 +1,19 @@
+# Compiled output
+bin/
+out/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.settings/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log

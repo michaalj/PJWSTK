@@ -1,0 +1,83 @@
+# .gitignore for SBD Labs
+
+# -------
+# OS files
+# -------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# -------
+# IDE & editor files
+# -------
+
+# JetBrains (DataGrip, IntelliJ)
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# SQL Developer (Oracle)
+*.jws
+.sqldeveloper/
+
+# Azure Data Studio / SSMS
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# -------
+# SQL Server specific
+# -------
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.trn
+
+# -------
+# Oracle specific
+# -------
+*.dmp
+*.log
+tnsnames.ora
+sqlnet.ora
+
+# -------
+# Temporary & backup files
+# -------
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+*.bak
+*.orig
+
+# -------
+# Credentials & connection strings
+# DO NOT commit database credentials
+# -------
+*.env
+.env
+connection.json
+credentials.json
+secrets.json
+config.local.*
+
+# -------
+# Export & generated files
+# -------
+*.csv
+*.xlsx
+*.pdf
+exports/
+output/

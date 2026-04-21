@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# FastF1 cache & generated data
+data/cache/
+data/raw/
+data/processed/
+data/models/
+data/plots/
+
+# Trained models
+*.pkl
+*.pickle
+*.joblib
+
+# Generated plots
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Testing
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Misc
+*.log
+*.tmp
